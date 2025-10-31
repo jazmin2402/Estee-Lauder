@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.titulo {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.menu, .contacto {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.cuerpo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 100px 0;
+    background-image: url("img/fondo.jpg"); 
+    background-size: cover;
+    background-position: center;
+}
+
+.categoria {
+    text-align: center;
+}
+
+.caja {
+    width: 280px;
+    height: 280px;
+    background: #d8d8d8; 
+    margin-bottom: 10px;
+}
+
+/* -------- TEXTO INFERIOR -------- */
+.descubre {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 992px) {
+    .titulo {
+        font-size: 22px;
+    }
+    .cuerpo {
+        gap: 50px;
+        padding: 60px 0;
+    }
+}
+
+/* -------- MEDIA QUERY (pantallas pequeñas - celular) -------- */
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .cuerpo {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .titulo {
+        font-size: 20px;
+    }
+}
